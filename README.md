@@ -1,4 +1,4 @@
-# textdrill
+# TEXTDRILL
 
 **A semantic compiler for TiddlyWiki‑transcluded documents.**
 
