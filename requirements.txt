@@ -1,0 +1,4 @@
+# textdrill core is stdlib-only. Optional engines:
+#   spacy>=3.7      # noun-chunk / NER enrichment engine
+#   amrlib>=0.7     # AMR concept engine
+# PDF ingestion is delegated to pdfdrill (MathPix) — see README.

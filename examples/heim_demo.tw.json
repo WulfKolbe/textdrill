@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Heim1979",
+    "tags": "bibinfo",
+    "role": "bibinfo",
+    "caption": "Elementary Structures of Matter — a geometric mass formula",
+    "authors": "Burkhard Heim; Walter Dröscher",
+    "year": "1979"
+  },
+  {
+    "title": "Heim1979_abstract",
+    "tags": "abstract",
+    "role": "abstract",
+    "text": "We derive a geometric mass formula in which elementary particle masses arise as eigenvalues of a structure operator on a discrete, quantized spacetime metric. The construction proceeds from a six-dimensional manifold whose curvature encodes mass and charge. We relate the eigenvalue spectrum to observed particle masses and discuss the role of the metric tensor and the quantized geometry."
+  },
+  {
+    "title": "Heim1979_intro",
+    "tags": "introduction paragraph",
+    "role": "introduction",
+    "text": "Heim's programme treats mass as a geometric quantity. The central object is a structure operator acting on a quantized metric tensor over a six-dimensional manifold. Its eigenvalues are the elementary particle masses."
+  },
+  {
+    "title": "Heim1979_TOC",
+    "tags": "toc",
+    "role": "toc",
+    "text": "! Foundations\n* [[Heim1979_intro]]\n* [[Heim1979_p001]]\n! Mass formula\n* [[Heim1979_p002]]\n* [[Heim1979_p003]]\n! Comparison\n* [[Heim1979_p004]]"
+  },
+
+  {
+    "title": "Heim1979_p001",
+    "tags": "paragraph",
+    "text": "We model spacetime as a six-dimensional manifold with a quantized metric tensor {{Heim1979_FO0001||FO}}. The discrete geometry is illustrated in {{Heim1979_DIA0001||DIA}}, where each cell carries a fixed metric. This quantized geometry is the substrate for the structure operator, following [[Heim1979_intro]]."
+  },
+  {
+    "title": "Heim1979_p002",
+    "tags": "paragraph",
+    "text": "The structure operator acts on the metric and its eigenvalues give the masses, as expressed in {{Heim1979_FO0002||FO}}. The eigenvalue problem generalises the relation introduced earlier in {{Heim1979_FO0001||FREF}}."
+  },
+  {
+    "title": "Heim1979_p003",
+    "tags": "paragraph",
+    "text": "Solving {{Heim1979_FO0002||FO}} yields a discrete mass spectrum. The quantized curvature of the manifold bounds the spectrum from below, a point also made by {{mirzakhani2008||CIT}} for hyperbolic surfaces."
+  },
+  {
+    "title": "Heim1979_p004",
+    "tags": "paragraph",
+    "text": "Comparing the computed eigenvalues with observed particle masses gives the agreement summarised in {{Heim1979_TAB0001||TAB}}. The largest deviation occurs for the heaviest particle, consistent with the curvature bound from {{Heim1979_FO0002||FREF}}."
+  },
+
+  {
+    "title": "Heim1979_FO0001",
+    "tags": "formula",
+    "code": "FO",
+    "caption": "quantized metric tensor on the six-dimensional manifold",
+    "latex": "g_{\\mu\\nu} = g_{\\mu\\nu}^{(0)} + \\ell^2 \\, \\kappa_{\\mu\\nu}"
+  },
+  {
+    "title": "Heim1979_FO0002",
+    "tags": "formula",
+    "code": "FO",
+    "caption": "structure-operator eigenvalue equation for the mass spectrum",
+    "latex": "\\hat{S}\\,\\psi_n = m_n\\,\\psi_n"
+  },
+  {
+    "title": "Heim1979_DIA0001",
+    "tags": "diagram",
+    "code": "DIA",
+    "caption": "a discrete lattice of metric cells over the manifold",
+    "src": "fig/lattice.svg"
+  },
+  {
+    "title": "Heim1979_TAB0001",
+    "tags": "table",
+    "code": "TAB",
+    "caption": "computed versus observed elementary particle masses",
+    "src": "tab/masses.csv"
+  },
+  {
+    "title": "mirzakhani2008",
+    "tags": "citation",
+    "code": "CIT",
+    "caption": "Mirzakhani, growth of the number of simple closed geodesics, 2008",
+    "authors": "Maryam Mirzakhani",
+    "year": "2008"
+  },
+
+  {
+    "title": "$:/tpl/spoken/FO",
+    "tags": "template",
+    "set": "spoken",
+    "applies": "FO",
+    "text": "the equation for $(gloss)$"
+  },
+  {
+    "title": "$:/tpl/spoken/FREF",
+    "tags": "template",
+    "set": "spoken",
+    "applies": "FREF",
+    "text": "the earlier equation for $(gloss)$"
+  },
+  {
+    "title": "$:/tpl/spoken/DIA",
+    "tags": "template",
+    "set": "spoken",
+    "applies": "DIA",
+    "text": "a diagram showing $(gloss)$"
+  },
+  {
+    "title": "$:/tpl/spoken/TAB",
+    "tags": "template",
+    "set": "spoken",
+    "applies": "TAB",
+    "text": "a table of $(gloss)$"
+  },
+  {
+    "title": "$:/tpl/spoken/CIT",
+    "tags": "template",
+    "set": "spoken",
+    "applies": "CIT",
+    "text": "the work of $(authors)$"
+  }
+]

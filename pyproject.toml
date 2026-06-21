@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "textdrill"
+version = "0.1.0"
+description = "A semantic compiler for TiddlyWiki-transcluded documents: resolves transclusions through swappable template sets and induces a higher-level concept graph."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Wulf Kolbe"}]
+dependencies = []                       # stdlib-only core
+
+[project.optional-dependencies]
+nlp = ["spacy>=3.7"]
+amr = ["amrlib>=0.7"]
+
+[project.scripts]
+textdrill = "textdrill.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

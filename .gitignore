@@ -1,0 +1,25 @@
+# --- secrets: keys live ONLY in .env (never committed); .env.example is tracked ---
+.env
+*.env
+!.env.example
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+# --- textdrill outputs ---
+textdrill_out/
+out/
+*.spoken.md
+*.graph.json
+*.graph.graphml
+*.textdrill.tw.json
+# --- drilled PDFs / large artifacts (store via release assets / LFS instead) ---
+pdfs/*.pdf
+drill/
